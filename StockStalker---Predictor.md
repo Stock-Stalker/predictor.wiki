@@ -1,5 +1,3 @@
-# StockStalker - Predictor
-
 > The predictive model behind StockStalker
 
 Base url: `http://stockstalker.tk/predictor/`
