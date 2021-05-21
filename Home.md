@@ -2,7 +2,7 @@
 
 > The predictive model behind StockStalker
 
-Base url: `<http://stockstalker.tk/predictor/``>
+Base url: `<http://stockstalker.tk/predictor/>`
 
 ## Get a Prediction
 
